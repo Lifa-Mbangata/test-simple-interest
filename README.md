@@ -25,7 +25,12 @@ Run the script with three parameters:
 ./simple-interest.sh principal rate time
 ```
 
-**Note**: There is a typo in the formula documentation that needs to be fixed.
+## Example:
+```bash
+./simple-interest.sh 1000 5 2
+```
+
+This will calculate the simple interest on a principal of 1000, at 5% rate, for 2 years.
 
 ## License
 
